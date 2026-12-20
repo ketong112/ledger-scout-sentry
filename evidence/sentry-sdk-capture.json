@@ -1,0 +1,1413 @@
+{
+  "sdk_version": "3.1.0",
+  "envelopes": 1,
+  "items": [
+    {
+      "type": "span",
+      "payload": {
+        "version": 2,
+        "items": [
+          {
+            "trace_id": "ac1bf40465d04b20ad5e3b42edd1a591",
+            "span_id": "a597aa06333a1eb3",
+            "name": "chat ledger-scout-planner-1",
+            "status": "ok",
+            "is_segment": false,
+            "start_timestamp": 1797765849.367581,
+            "end_timestamp": 1797765849.367757,
+            "parent_span_id": "a1192c61dd9d5adc",
+            "attributes": {
+              "sentry.origin": {
+                "value": "manual",
+                "type": "string"
+              },
+              "sentry.trace_lifecycle": {
+                "value": "stream",
+                "type": "string"
+              },
+              "sentry.op": {
+                "value": "gen_ai.chat",
+                "type": "string"
+              },
+              "gen_ai.operation.name": {
+                "value": "chat",
+                "type": "string"
+              },
+              "gen_ai.provider.name": {
+                "value": "local",
+                "type": "string"
+              },
+              "gen_ai.request.model": {
+                "value": "ledger-scout-planner-1",
+                "type": "string"
+              },
+              "gen_ai.agent.name": {
+                "value": "Ledger Scout",
+                "type": "string"
+              },
+              "gen_ai.conversation.id": {
+                "value": "ledger-scout-sdk-verify",
+                "type": "string"
+              },
+              "gen_ai.system_instructions": {
+                "value": "You are Ledger Scout. Audit the expense ledger with tools. Call one tool per step. Finish with a short leak report.",
+                "type": "string"
+              },
+              "gen_ai.tool.definitions": {
+                "value": "[{\"name\": \"load_ledger\", \"description\": \"Load expense rows from a CSV file\"}, {\"name\": \"category_totals\", \"description\": \"Total spend per category, or one category\"}, {\"name\": \"find_anomalies\", \"description\": \"Find rows far above the median row\"}, {\"name\": \"budget_check\", \"description\": \"Compare total spend against a budget\"}]",
+                "type": "string"
+              },
+              "gen_ai.input.messages": {
+                "value": "[{\"role\": \"user\", \"parts\": [{\"type\": \"text\", \"content\": \"Question: Where did money leak this month and am I over budget?\\nSummary state: {}\"}]}]",
+                "type": "string"
+              },
+              "thread.id": {
+                "value": "128416453681280",
+                "type": "string"
+              },
+              "thread.name": {
+                "value": "MainThread",
+                "type": "string"
+              },
+              "gen_ai.response.model": {
+                "value": "ledger-scout-planner-1",
+                "type": "string"
+              },
+              "gen_ai.response.id": {
+                "value": "local-ledger-scout-sdk-verify-1",
+                "type": "string"
+              },
+              "gen_ai.output.messages": {
+                "value": "[{\"role\": \"assistant\", \"parts\": [{\"type\": \"tool_call\", \"id\": \"call_1\", \"name\": \"load_ledger\", \"arguments\": \"{}\"}]}]",
+                "type": "string"
+              },
+              "gen_ai.response.finish_reasons": {
+                "value": "[\"tool_calls\"]",
+                "type": "string"
+              },
+              "gen_ai.usage.input_tokens": {
+                "value": 176,
+                "type": "integer"
+              },
+              "gen_ai.usage.output_tokens": {
+                "value": 52,
+                "type": "integer"
+              },
+              "gen_ai.usage.total_tokens": {
+                "value": 228,
+                "type": "integer"
+              },
+              "sentry.segment.id": {
+                "value": "a1192c61dd9d5adc",
+                "type": "string"
+              },
+              "sentry.segment.name": {
+                "value": "invoke_agent Ledger Scout",
+                "type": "string"
+              },
+              "sentry.sdk.name": {
+                "value": "sentry.python",
+                "type": "string"
+              },
+              "sentry.sdk.version": {
+                "value": "3.1.0",
+                "type": "string"
+              },
+              "process.runtime.name": {
+                "value": "CPython",
+                "type": "string"
+              },
+              "process.runtime.version": {
+                "value": "3.12.3",
+                "type": "string"
+              },
+              "server.address": {
+                "value": "htch-runtime",
+                "type": "string"
+              },
+              "sentry.environment": {
+                "value": "production",
+                "type": "string"
+              },
+              "sentry.release": {
+                "value": "ledger-scout@1.0.0",
+                "type": "string"
+              }
+            }
+          },
+          {
+            "trace_id": "ac1bf40465d04b20ad5e3b42edd1a591",
+            "span_id": "99ca075aa9343e2d",
+            "name": "execute_tool load_ledger",
+            "status": "ok",
+            "is_segment": false,
+            "start_timestamp": 1797765849.368265,
+            "end_timestamp": 1797765849.368568,
+            "parent_span_id": "a1192c61dd9d5adc",
+            "attributes": {
+              "sentry.origin": {
+                "value": "manual",
+                "type": "string"
+              },
+              "sentry.trace_lifecycle": {
+                "value": "stream",
+                "type": "string"
+              },
+              "sentry.op": {
+                "value": "gen_ai.execute_tool",
+                "type": "string"
+              },
+              "gen_ai.operation.name": {
+                "value": "execute_tool",
+                "type": "string"
+              },
+              "gen_ai.agent.name": {
+                "value": "Ledger Scout",
+                "type": "string"
+              },
+              "gen_ai.conversation.id": {
+                "value": "ledger-scout-sdk-verify",
+                "type": "string"
+              },
+              "gen_ai.tool.name": {
+                "value": "load_ledger",
+                "type": "string"
+              },
+              "gen_ai.tool.description": {
+                "value": "Load expense rows from a CSV file",
+                "type": "string"
+              },
+              "gen_ai.tool.call.arguments": {
+                "value": "{}",
+                "type": "string"
+              },
+              "thread.id": {
+                "value": "128416453681280",
+                "type": "string"
+              },
+              "thread.name": {
+                "value": "MainThread",
+                "type": "string"
+              },
+              "gen_ai.tool.call.result": {
+                "value": "{\"rows\": 46, \"total\": 4428000}",
+                "type": "string"
+              },
+              "sentry.segment.id": {
+                "value": "a1192c61dd9d5adc",
+                "type": "string"
+              },
+              "sentry.segment.name": {
+                "value": "invoke_agent Ledger Scout",
+                "type": "string"
+              },
+              "sentry.sdk.name": {
+                "value": "sentry.python",
+                "type": "string"
+              },
+              "sentry.sdk.version": {
+                "value": "3.1.0",
+                "type": "string"
+              },
+              "process.runtime.name": {
+                "value": "CPython",
+                "type": "string"
+              },
+              "process.runtime.version": {
+                "value": "3.12.3",
+                "type": "string"
+              },
+              "server.address": {
+                "value": "htch-runtime",
+                "type": "string"
+              },
+              "sentry.environment": {
+                "value": "production",
+                "type": "string"
+              },
+              "sentry.release": {
+                "value": "ledger-scout@1.0.0",
+                "type": "string"
+              }
+            }
+          },
+          {
+            "trace_id": "ac1bf40465d04b20ad5e3b42edd1a591",
+            "span_id": "915c6fd1fe0505c5",
+            "name": "chat ledger-scout-planner-1",
+            "status": "ok",
+            "is_segment": false,
+            "start_timestamp": 1797765849.368717,
+            "end_timestamp": 1797765849.36884,
+            "parent_span_id": "a1192c61dd9d5adc",
+            "attributes": {
+              "sentry.origin": {
+                "value": "manual",
+                "type": "string"
+              },
+              "sentry.trace_lifecycle": {
+                "value": "stream",
+                "type": "string"
+              },
+              "sentry.op": {
+                "value": "gen_ai.chat",
+                "type": "string"
+              },
+              "gen_ai.operation.name": {
+                "value": "chat",
+                "type": "string"
+              },
+              "gen_ai.provider.name": {
+                "value": "local",
+                "type": "string"
+              },
+              "gen_ai.request.model": {
+                "value": "ledger-scout-planner-1",
+                "type": "string"
+              },
+              "gen_ai.agent.name": {
+                "value": "Ledger Scout",
+                "type": "string"
+              },
+              "gen_ai.conversation.id": {
+                "value": "ledger-scout-sdk-verify",
+                "type": "string"
+              },
+              "gen_ai.system_instructions": {
+                "value": "You are Ledger Scout. Audit the expense ledger with tools. Call one tool per step. Finish with a short leak report.",
+                "type": "string"
+              },
+              "gen_ai.tool.definitions": {
+                "value": "[{\"name\": \"load_ledger\", \"description\": \"Load expense rows from a CSV file\"}, {\"name\": \"category_totals\", \"description\": \"Total spend per category, or one category\"}, {\"name\": \"find_anomalies\", \"description\": \"Find rows far above the median row\"}, {\"name\": \"budget_check\", \"description\": \"Compare total spend against a budget\"}]",
+                "type": "string"
+              },
+              "gen_ai.input.messages": {
+                "value": "[{\"role\": \"user\", \"parts\": [{\"type\": \"text\", \"content\": \"Question: Where did money leak this month and am I over budget?\\nSummary state: {\\\"loaded\\\": {\\\"rows\\\": 46, \\\"total\\\": 4428000}}\"}]}]",
+                "type": "string"
+              },
+              "thread.id": {
+                "value": "128416453681280",
+                "type": "string"
+              },
+              "thread.name": {
+                "value": "MainThread",
+                "type": "string"
+              },
+              "gen_ai.response.model": {
+                "value": "ledger-scout-planner-1",
+                "type": "string"
+              },
+              "gen_ai.response.id": {
+                "value": "local-ledger-scout-sdk-verify-2",
+                "type": "string"
+              },
+              "gen_ai.output.messages": {
+                "value": "[{\"role\": \"assistant\", \"parts\": [{\"type\": \"tool_call\", \"id\": \"call_2\", \"name\": \"category_totals\", \"arguments\": \"{}\"}]}]",
+                "type": "string"
+              },
+              "gen_ai.response.finish_reasons": {
+                "value": "[\"tool_calls\"]",
+                "type": "string"
+              },
+              "gen_ai.usage.input_tokens": {
+                "value": 199,
+                "type": "integer"
+              },
+              "gen_ai.usage.output_tokens": {
+                "value": 52,
+                "type": "integer"
+              },
+              "gen_ai.usage.total_tokens": {
+                "value": 251,
+                "type": "integer"
+              },
+              "sentry.segment.id": {
+                "value": "a1192c61dd9d5adc",
+                "type": "string"
+              },
+              "sentry.segment.name": {
+                "value": "invoke_agent Ledger Scout",
+                "type": "string"
+              },
+              "sentry.sdk.name": {
+                "value": "sentry.python",
+                "type": "string"
+              },
+              "sentry.sdk.version": {
+                "value": "3.1.0",
+                "type": "string"
+              },
+              "process.runtime.name": {
+                "value": "CPython",
+                "type": "string"
+              },
+              "process.runtime.version": {
+                "value": "3.12.3",
+                "type": "string"
+              },
+              "server.address": {
+                "value": "htch-runtime",
+                "type": "string"
+              },
+              "sentry.environment": {
+                "value": "production",
+                "type": "string"
+              },
+              "sentry.release": {
+                "value": "ledger-scout@1.0.0",
+                "type": "string"
+              }
+            }
+          },
+          {
+            "trace_id": "ac1bf40465d04b20ad5e3b42edd1a591",
+            "span_id": "82d5dd3f73bdb52a",
+            "name": "execute_tool category_totals",
+            "status": "ok",
+            "is_segment": false,
+            "start_timestamp": 1797765849.368924,
+            "end_timestamp": 1797765849.368974,
+            "parent_span_id": "a1192c61dd9d5adc",
+            "attributes": {
+              "sentry.origin": {
+                "value": "manual",
+                "type": "string"
+              },
+              "sentry.trace_lifecycle": {
+                "value": "stream",
+                "type": "string"
+              },
+              "sentry.op": {
+                "value": "gen_ai.execute_tool",
+                "type": "string"
+              },
+              "gen_ai.operation.name": {
+                "value": "execute_tool",
+                "type": "string"
+              },
+              "gen_ai.agent.name": {
+                "value": "Ledger Scout",
+                "type": "string"
+              },
+              "gen_ai.conversation.id": {
+                "value": "ledger-scout-sdk-verify",
+                "type": "string"
+              },
+              "gen_ai.tool.name": {
+                "value": "category_totals",
+                "type": "string"
+              },
+              "gen_ai.tool.description": {
+                "value": "Total spend per category, or one category",
+                "type": "string"
+              },
+              "gen_ai.tool.call.arguments": {
+                "value": "{}",
+                "type": "string"
+              },
+              "thread.id": {
+                "value": "128416453681280",
+                "type": "string"
+              },
+              "thread.name": {
+                "value": "MainThread",
+                "type": "string"
+              },
+              "gen_ai.tool.call.result": {
+                "value": "{\"household\": 1490000, \"food\": 1132000, \"transport\": 669000, \"health\": 627000, \"utilities\": 510000}",
+                "type": "string"
+              },
+              "sentry.segment.id": {
+                "value": "a1192c61dd9d5adc",
+                "type": "string"
+              },
+              "sentry.segment.name": {
+                "value": "invoke_agent Ledger Scout",
+                "type": "string"
+              },
+              "sentry.sdk.name": {
+                "value": "sentry.python",
+                "type": "string"
+              },
+              "sentry.sdk.version": {
+                "value": "3.1.0",
+                "type": "string"
+              },
+              "process.runtime.name": {
+                "value": "CPython",
+                "type": "string"
+              },
+              "process.runtime.version": {
+                "value": "3.12.3",
+                "type": "string"
+              },
+              "server.address": {
+                "value": "htch-runtime",
+                "type": "string"
+              },
+              "sentry.environment": {
+                "value": "production",
+                "type": "string"
+              },
+              "sentry.release": {
+                "value": "ledger-scout@1.0.0",
+                "type": "string"
+              }
+            }
+          },
+          {
+            "trace_id": "ac1bf40465d04b20ad5e3b42edd1a591",
+            "span_id": "8161274b0caabe15",
+            "name": "chat ledger-scout-planner-1",
+            "status": "ok",
+            "is_segment": false,
+            "start_timestamp": 1797765849.369063,
+            "end_timestamp": 1797765849.3692,
+            "parent_span_id": "a1192c61dd9d5adc",
+            "attributes": {
+              "sentry.origin": {
+                "value": "manual",
+                "type": "string"
+              },
+              "sentry.trace_lifecycle": {
+                "value": "stream",
+                "type": "string"
+              },
+              "sentry.op": {
+                "value": "gen_ai.chat",
+                "type": "string"
+              },
+              "gen_ai.operation.name": {
+                "value": "chat",
+                "type": "string"
+              },
+              "gen_ai.provider.name": {
+                "value": "local",
+                "type": "string"
+              },
+              "gen_ai.request.model": {
+                "value": "ledger-scout-planner-1",
+                "type": "string"
+              },
+              "gen_ai.agent.name": {
+                "value": "Ledger Scout",
+                "type": "string"
+              },
+              "gen_ai.conversation.id": {
+                "value": "ledger-scout-sdk-verify",
+                "type": "string"
+              },
+              "gen_ai.system_instructions": {
+                "value": "You are Ledger Scout. Audit the expense ledger with tools. Call one tool per step. Finish with a short leak report.",
+                "type": "string"
+              },
+              "gen_ai.tool.definitions": {
+                "value": "[{\"name\": \"load_ledger\", \"description\": \"Load expense rows from a CSV file\"}, {\"name\": \"category_totals\", \"description\": \"Total spend per category, or one category\"}, {\"name\": \"find_anomalies\", \"description\": \"Find rows far above the median row\"}, {\"name\": \"budget_check\", \"description\": \"Compare total spend against a budget\"}]",
+                "type": "string"
+              },
+              "gen_ai.input.messages": {
+                "value": "[{\"role\": \"user\", \"parts\": [{\"type\": \"text\", \"content\": \"Question: Where did money leak this month and am I over budget?\\nSummary state: {\\\"loaded\\\": {\\\"rows\\\": 46, \\\"total\\\": 4428000}, \\\"totals\\\": {\\\"household\\\": 1490000, \\\"food\\\": 1132000, \\\"transport\\\": 669000, \\\"health\\\": 627000, \\\"utilities\\\": 510000}}\"}]}]",
+                "type": "string"
+              },
+              "thread.id": {
+                "value": "128416453681280",
+                "type": "string"
+              },
+              "thread.name": {
+                "value": "MainThread",
+                "type": "string"
+              },
+              "gen_ai.response.model": {
+                "value": "ledger-scout-planner-1",
+                "type": "string"
+              },
+              "gen_ai.response.id": {
+                "value": "local-ledger-scout-sdk-verify-3",
+                "type": "string"
+              },
+              "gen_ai.output.messages": {
+                "value": "[{\"role\": \"assistant\", \"parts\": [{\"type\": \"tool_call\", \"id\": \"call_3\", \"name\": \"category_totals\", \"arguments\": \"{\\\"category\\\": \\\"food\\\"}\"}]}]",
+                "type": "string"
+              },
+              "gen_ai.response.finish_reasons": {
+                "value": "[\"tool_calls\"]",
+                "type": "string"
+              },
+              "gen_ai.usage.input_tokens": {
+                "value": 247,
+                "type": "integer"
+              },
+              "gen_ai.usage.output_tokens": {
+                "value": 63,
+                "type": "integer"
+              },
+              "gen_ai.usage.total_tokens": {
+                "value": 310,
+                "type": "integer"
+              },
+              "sentry.segment.id": {
+                "value": "a1192c61dd9d5adc",
+                "type": "string"
+              },
+              "sentry.segment.name": {
+                "value": "invoke_agent Ledger Scout",
+                "type": "string"
+              },
+              "sentry.sdk.name": {
+                "value": "sentry.python",
+                "type": "string"
+              },
+              "sentry.sdk.version": {
+                "value": "3.1.0",
+                "type": "string"
+              },
+              "process.runtime.name": {
+                "value": "CPython",
+                "type": "string"
+              },
+              "process.runtime.version": {
+                "value": "3.12.3",
+                "type": "string"
+              },
+              "server.address": {
+                "value": "htch-runtime",
+                "type": "string"
+              },
+              "sentry.environment": {
+                "value": "production",
+                "type": "string"
+              },
+              "sentry.release": {
+                "value": "ledger-scout@1.0.0",
+                "type": "string"
+              }
+            }
+          },
+          {
+            "trace_id": "ac1bf40465d04b20ad5e3b42edd1a591",
+            "span_id": "a6317f3ab05b4202",
+            "name": "execute_tool category_totals",
+            "status": "ok",
+            "is_segment": false,
+            "start_timestamp": 1797765849.369488,
+            "end_timestamp": 1797765849.369526,
+            "parent_span_id": "a1192c61dd9d5adc",
+            "attributes": {
+              "sentry.origin": {
+                "value": "manual",
+                "type": "string"
+              },
+              "sentry.trace_lifecycle": {
+                "value": "stream",
+                "type": "string"
+              },
+              "sentry.op": {
+                "value": "gen_ai.execute_tool",
+                "type": "string"
+              },
+              "gen_ai.operation.name": {
+                "value": "execute_tool",
+                "type": "string"
+              },
+              "gen_ai.agent.name": {
+                "value": "Ledger Scout",
+                "type": "string"
+              },
+              "gen_ai.conversation.id": {
+                "value": "ledger-scout-sdk-verify",
+                "type": "string"
+              },
+              "gen_ai.tool.name": {
+                "value": "category_totals",
+                "type": "string"
+              },
+              "gen_ai.tool.description": {
+                "value": "Total spend per category, or one category",
+                "type": "string"
+              },
+              "gen_ai.tool.call.arguments": {
+                "value": "{\"category\": \"food\"}",
+                "type": "string"
+              },
+              "thread.id": {
+                "value": "128416453681280",
+                "type": "string"
+              },
+              "thread.name": {
+                "value": "MainThread",
+                "type": "string"
+              },
+              "gen_ai.tool.call.result": {
+                "value": "{\"food\": 1132000}",
+                "type": "string"
+              },
+              "sentry.segment.id": {
+                "value": "a1192c61dd9d5adc",
+                "type": "string"
+              },
+              "sentry.segment.name": {
+                "value": "invoke_agent Ledger Scout",
+                "type": "string"
+              },
+              "sentry.sdk.name": {
+                "value": "sentry.python",
+                "type": "string"
+              },
+              "sentry.sdk.version": {
+                "value": "3.1.0",
+                "type": "string"
+              },
+              "process.runtime.name": {
+                "value": "CPython",
+                "type": "string"
+              },
+              "process.runtime.version": {
+                "value": "3.12.3",
+                "type": "string"
+              },
+              "server.address": {
+                "value": "htch-runtime",
+                "type": "string"
+              },
+              "sentry.environment": {
+                "value": "production",
+                "type": "string"
+              },
+              "sentry.release": {
+                "value": "ledger-scout@1.0.0",
+                "type": "string"
+              }
+            }
+          },
+          {
+            "trace_id": "ac1bf40465d04b20ad5e3b42edd1a591",
+            "span_id": "8256d9ccc6d7e9a1",
+            "name": "chat ledger-scout-planner-1",
+            "status": "ok",
+            "is_segment": false,
+            "start_timestamp": 1797765849.369608,
+            "end_timestamp": 1797765849.369767,
+            "parent_span_id": "a1192c61dd9d5adc",
+            "attributes": {
+              "sentry.origin": {
+                "value": "manual",
+                "type": "string"
+              },
+              "sentry.trace_lifecycle": {
+                "value": "stream",
+                "type": "string"
+              },
+              "sentry.op": {
+                "value": "gen_ai.chat",
+                "type": "string"
+              },
+              "gen_ai.operation.name": {
+                "value": "chat",
+                "type": "string"
+              },
+              "gen_ai.provider.name": {
+                "value": "local",
+                "type": "string"
+              },
+              "gen_ai.request.model": {
+                "value": "ledger-scout-planner-1",
+                "type": "string"
+              },
+              "gen_ai.agent.name": {
+                "value": "Ledger Scout",
+                "type": "string"
+              },
+              "gen_ai.conversation.id": {
+                "value": "ledger-scout-sdk-verify",
+                "type": "string"
+              },
+              "gen_ai.system_instructions": {
+                "value": "You are Ledger Scout. Audit the expense ledger with tools. Call one tool per step. Finish with a short leak report.",
+                "type": "string"
+              },
+              "gen_ai.tool.definitions": {
+                "value": "[{\"name\": \"load_ledger\", \"description\": \"Load expense rows from a CSV file\"}, {\"name\": \"category_totals\", \"description\": \"Total spend per category, or one category\"}, {\"name\": \"find_anomalies\", \"description\": \"Find rows far above the median row\"}, {\"name\": \"budget_check\", \"description\": \"Compare total spend against a budget\"}]",
+                "type": "string"
+              },
+              "gen_ai.input.messages": {
+                "value": "[{\"role\": \"user\", \"parts\": [{\"type\": \"text\", \"content\": \"Question: Where did money leak this month and am I over budget?\\nSummary state: {\\\"loaded\\\": {\\\"rows\\\": 46, \\\"total\\\": 4428000}, \\\"totals\\\": {\\\"household\\\": 1490000, \\\"food\\\": 1132000, \\\"transport\\\": 669000, \\\"health\\\": 627000, \\\"utilities\\\": 510000}, \\\"food_total\\\": {\\\"food\\\": 1132000}}\"}]}]",
+                "type": "string"
+              },
+              "thread.id": {
+                "value": "128416453681280",
+                "type": "string"
+              },
+              "thread.name": {
+                "value": "MainThread",
+                "type": "string"
+              },
+              "gen_ai.response.model": {
+                "value": "ledger-scout-planner-1",
+                "type": "string"
+              },
+              "gen_ai.response.id": {
+                "value": "local-ledger-scout-sdk-verify-4",
+                "type": "string"
+              },
+              "gen_ai.output.messages": {
+                "value": "[{\"role\": \"assistant\", \"parts\": [{\"type\": \"tool_call\", \"id\": \"call_4\", \"name\": \"find_anomalies\", \"arguments\": \"{\\\"factor\\\": 4.0}\"}]}]",
+                "type": "string"
+              },
+              "gen_ai.response.finish_reasons": {
+                "value": "[\"tool_calls\"]",
+                "type": "string"
+              },
+              "gen_ai.usage.input_tokens": {
+                "value": 263,
+                "type": "integer"
+              },
+              "gen_ai.usage.output_tokens": {
+                "value": 61,
+                "type": "integer"
+              },
+              "gen_ai.usage.total_tokens": {
+                "value": 324,
+                "type": "integer"
+              },
+              "sentry.segment.id": {
+                "value": "a1192c61dd9d5adc",
+                "type": "string"
+              },
+              "sentry.segment.name": {
+                "value": "invoke_agent Ledger Scout",
+                "type": "string"
+              },
+              "sentry.sdk.name": {
+                "value": "sentry.python",
+                "type": "string"
+              },
+              "sentry.sdk.version": {
+                "value": "3.1.0",
+                "type": "string"
+              },
+              "process.runtime.name": {
+                "value": "CPython",
+                "type": "string"
+              },
+              "process.runtime.version": {
+                "value": "3.12.3",
+                "type": "string"
+              },
+              "server.address": {
+                "value": "htch-runtime",
+                "type": "string"
+              },
+              "sentry.environment": {
+                "value": "production",
+                "type": "string"
+              },
+              "sentry.release": {
+                "value": "ledger-scout@1.0.0",
+                "type": "string"
+              }
+            }
+          },
+          {
+            "trace_id": "ac1bf40465d04b20ad5e3b42edd1a591",
+            "span_id": "b4388800aa72c037",
+            "name": "execute_tool find_anomalies",
+            "status": "ok",
+            "is_segment": false,
+            "start_timestamp": 1797765849.36983,
+            "end_timestamp": 1797765849.369877,
+            "parent_span_id": "a1192c61dd9d5adc",
+            "attributes": {
+              "sentry.origin": {
+                "value": "manual",
+                "type": "string"
+              },
+              "sentry.trace_lifecycle": {
+                "value": "stream",
+                "type": "string"
+              },
+              "sentry.op": {
+                "value": "gen_ai.execute_tool",
+                "type": "string"
+              },
+              "gen_ai.operation.name": {
+                "value": "execute_tool",
+                "type": "string"
+              },
+              "gen_ai.agent.name": {
+                "value": "Ledger Scout",
+                "type": "string"
+              },
+              "gen_ai.conversation.id": {
+                "value": "ledger-scout-sdk-verify",
+                "type": "string"
+              },
+              "gen_ai.tool.name": {
+                "value": "find_anomalies",
+                "type": "string"
+              },
+              "gen_ai.tool.description": {
+                "value": "Find rows far above the median row",
+                "type": "string"
+              },
+              "gen_ai.tool.call.arguments": {
+                "value": "{\"factor\": 4.0}",
+                "type": "string"
+              },
+              "thread.id": {
+                "value": "128416453681280",
+                "type": "string"
+              },
+              "thread.name": {
+                "value": "MainThread",
+                "type": "string"
+              },
+              "gen_ai.tool.call.result": {
+                "value": "{\"threshold\": 302000, \"anomalies\": [{\"date\": \"2026-12-14\", \"category\": \"household\", \"item\": \"water pump replacement\", \"amount\": 850000}, {\"date\": \"2026-12-19\", \"category\": \"food\", \"item\": \"family gathering catering\", \"amount\": 620000}]}",
+                "type": "string"
+              },
+              "sentry.segment.id": {
+                "value": "a1192c61dd9d5adc",
+                "type": "string"
+              },
+              "sentry.segment.name": {
+                "value": "invoke_agent Ledger Scout",
+                "type": "string"
+              },
+              "sentry.sdk.name": {
+                "value": "sentry.python",
+                "type": "string"
+              },
+              "sentry.sdk.version": {
+                "value": "3.1.0",
+                "type": "string"
+              },
+              "process.runtime.name": {
+                "value": "CPython",
+                "type": "string"
+              },
+              "process.runtime.version": {
+                "value": "3.12.3",
+                "type": "string"
+              },
+              "server.address": {
+                "value": "htch-runtime",
+                "type": "string"
+              },
+              "sentry.environment": {
+                "value": "production",
+                "type": "string"
+              },
+              "sentry.release": {
+                "value": "ledger-scout@1.0.0",
+                "type": "string"
+              }
+            }
+          },
+          {
+            "trace_id": "ac1bf40465d04b20ad5e3b42edd1a591",
+            "span_id": "9f05bd8701d616e9",
+            "name": "chat ledger-scout-planner-1",
+            "status": "ok",
+            "is_segment": false,
+            "start_timestamp": 1797765849.369962,
+            "end_timestamp": 1797765849.370101,
+            "parent_span_id": "a1192c61dd9d5adc",
+            "attributes": {
+              "sentry.origin": {
+                "value": "manual",
+                "type": "string"
+              },
+              "sentry.trace_lifecycle": {
+                "value": "stream",
+                "type": "string"
+              },
+              "sentry.op": {
+                "value": "gen_ai.chat",
+                "type": "string"
+              },
+              "gen_ai.operation.name": {
+                "value": "chat",
+                "type": "string"
+              },
+              "gen_ai.provider.name": {
+                "value": "local",
+                "type": "string"
+              },
+              "gen_ai.request.model": {
+                "value": "ledger-scout-planner-1",
+                "type": "string"
+              },
+              "gen_ai.agent.name": {
+                "value": "Ledger Scout",
+                "type": "string"
+              },
+              "gen_ai.conversation.id": {
+                "value": "ledger-scout-sdk-verify",
+                "type": "string"
+              },
+              "gen_ai.system_instructions": {
+                "value": "You are Ledger Scout. Audit the expense ledger with tools. Call one tool per step. Finish with a short leak report.",
+                "type": "string"
+              },
+              "gen_ai.tool.definitions": {
+                "value": "[{\"name\": \"load_ledger\", \"description\": \"Load expense rows from a CSV file\"}, {\"name\": \"category_totals\", \"description\": \"Total spend per category, or one category\"}, {\"name\": \"find_anomalies\", \"description\": \"Find rows far above the median row\"}, {\"name\": \"budget_check\", \"description\": \"Compare total spend against a budget\"}]",
+                "type": "string"
+              },
+              "gen_ai.input.messages": {
+                "value": "[{\"role\": \"user\", \"parts\": [{\"type\": \"text\", \"content\": \"Question: Where did money leak this month and am I over budget?\\nSummary state: {\\\"loaded\\\": {\\\"rows\\\": 46, \\\"total\\\": 4428000}, \\\"totals\\\": {\\\"household\\\": 1490000, \\\"food\\\": 1132000, \\\"transport\\\": 669000, \\\"health\\\": 627000, \\\"utilities\\\": 510000}, \\\"food_total\\\": {\\\"food\\\": 1132000}, \\\"anomalies\\\": {\\\"threshold\\\": 302000, \\\"anomalies\\\": [{\\\"date\\\": \\\"2026-12-14\\\", \\\"category\\\": \\\"household\\\", \\\"item\\\": \\\"water pump replacement\\\", \\\"amount\\\": 850000}, {\\\"date\\\": \\\"2026-12-19\\\", \\\"category\\\": \\\"food\\\", \\\"item\\\": \\\"family gathering catering\\\", \\\"amount\\\": 620000}]}}\"}]}]",
+                "type": "string"
+              },
+              "thread.id": {
+                "value": "128416453681280",
+                "type": "string"
+              },
+              "thread.name": {
+                "value": "MainThread",
+                "type": "string"
+              },
+              "gen_ai.response.model": {
+                "value": "ledger-scout-planner-1",
+                "type": "string"
+              },
+              "gen_ai.response.id": {
+                "value": "local-ledger-scout-sdk-verify-5",
+                "type": "string"
+              },
+              "gen_ai.output.messages": {
+                "value": "[{\"role\": \"assistant\", \"parts\": [{\"type\": \"tool_call\", \"id\": \"call_5\", \"name\": \"budget_check\", \"arguments\": \"{\\\"budget\\\": 3000000}\"}]}]",
+                "type": "string"
+              },
+              "gen_ai.response.finish_reasons": {
+                "value": "[\"tool_calls\"]",
+                "type": "string"
+              },
+              "gen_ai.usage.input_tokens": {
+                "value": 391,
+                "type": "integer"
+              },
+              "gen_ai.usage.output_tokens": {
+                "value": 59,
+                "type": "integer"
+              },
+              "gen_ai.usage.total_tokens": {
+                "value": 450,
+                "type": "integer"
+              },
+              "sentry.segment.id": {
+                "value": "a1192c61dd9d5adc",
+                "type": "string"
+              },
+              "sentry.segment.name": {
+                "value": "invoke_agent Ledger Scout",
+                "type": "string"
+              },
+              "sentry.sdk.name": {
+                "value": "sentry.python",
+                "type": "string"
+              },
+              "sentry.sdk.version": {
+                "value": "3.1.0",
+                "type": "string"
+              },
+              "process.runtime.name": {
+                "value": "CPython",
+                "type": "string"
+              },
+              "process.runtime.version": {
+                "value": "3.12.3",
+                "type": "string"
+              },
+              "server.address": {
+                "value": "htch-runtime",
+                "type": "string"
+              },
+              "sentry.environment": {
+                "value": "production",
+                "type": "string"
+              },
+              "sentry.release": {
+                "value": "ledger-scout@1.0.0",
+                "type": "string"
+              }
+            }
+          },
+          {
+            "trace_id": "ac1bf40465d04b20ad5e3b42edd1a591",
+            "span_id": "8fc7c834d29bab5e",
+            "name": "execute_tool budget_check",
+            "status": "ok",
+            "is_segment": false,
+            "start_timestamp": 1797765849.370183,
+            "end_timestamp": 1797765849.370211,
+            "parent_span_id": "a1192c61dd9d5adc",
+            "attributes": {
+              "sentry.origin": {
+                "value": "manual",
+                "type": "string"
+              },
+              "sentry.trace_lifecycle": {
+                "value": "stream",
+                "type": "string"
+              },
+              "sentry.op": {
+                "value": "gen_ai.execute_tool",
+                "type": "string"
+              },
+              "gen_ai.operation.name": {
+                "value": "execute_tool",
+                "type": "string"
+              },
+              "gen_ai.agent.name": {
+                "value": "Ledger Scout",
+                "type": "string"
+              },
+              "gen_ai.conversation.id": {
+                "value": "ledger-scout-sdk-verify",
+                "type": "string"
+              },
+              "gen_ai.tool.name": {
+                "value": "budget_check",
+                "type": "string"
+              },
+              "gen_ai.tool.description": {
+                "value": "Compare total spend against a budget",
+                "type": "string"
+              },
+              "gen_ai.tool.call.arguments": {
+                "value": "{\"budget\": 3000000}",
+                "type": "string"
+              },
+              "thread.id": {
+                "value": "128416453681280",
+                "type": "string"
+              },
+              "thread.name": {
+                "value": "MainThread",
+                "type": "string"
+              },
+              "gen_ai.tool.call.result": {
+                "value": "{\"budget\": 3000000, \"total\": 4428000, \"over_by\": 1428000}",
+                "type": "string"
+              },
+              "sentry.segment.id": {
+                "value": "a1192c61dd9d5adc",
+                "type": "string"
+              },
+              "sentry.segment.name": {
+                "value": "invoke_agent Ledger Scout",
+                "type": "string"
+              },
+              "sentry.sdk.name": {
+                "value": "sentry.python",
+                "type": "string"
+              },
+              "sentry.sdk.version": {
+                "value": "3.1.0",
+                "type": "string"
+              },
+              "process.runtime.name": {
+                "value": "CPython",
+                "type": "string"
+              },
+              "process.runtime.version": {
+                "value": "3.12.3",
+                "type": "string"
+              },
+              "server.address": {
+                "value": "htch-runtime",
+                "type": "string"
+              },
+              "sentry.environment": {
+                "value": "production",
+                "type": "string"
+              },
+              "sentry.release": {
+                "value": "ledger-scout@1.0.0",
+                "type": "string"
+              }
+            }
+          },
+          {
+            "trace_id": "ac1bf40465d04b20ad5e3b42edd1a591",
+            "span_id": "b9808f5350234229",
+            "name": "chat ledger-scout-planner-1",
+            "status": "ok",
+            "is_segment": false,
+            "start_timestamp": 1797765849.370287,
+            "end_timestamp": 1797765849.370442,
+            "parent_span_id": "a1192c61dd9d5adc",
+            "attributes": {
+              "sentry.origin": {
+                "value": "manual",
+                "type": "string"
+              },
+              "sentry.trace_lifecycle": {
+                "value": "stream",
+                "type": "string"
+              },
+              "sentry.op": {
+                "value": "gen_ai.chat",
+                "type": "string"
+              },
+              "gen_ai.operation.name": {
+                "value": "chat",
+                "type": "string"
+              },
+              "gen_ai.provider.name": {
+                "value": "local",
+                "type": "string"
+              },
+              "gen_ai.request.model": {
+                "value": "ledger-scout-planner-1",
+                "type": "string"
+              },
+              "gen_ai.agent.name": {
+                "value": "Ledger Scout",
+                "type": "string"
+              },
+              "gen_ai.conversation.id": {
+                "value": "ledger-scout-sdk-verify",
+                "type": "string"
+              },
+              "gen_ai.system_instructions": {
+                "value": "You are Ledger Scout. Audit the expense ledger with tools. Call one tool per step. Finish with a short leak report.",
+                "type": "string"
+              },
+              "gen_ai.tool.definitions": {
+                "value": "[{\"name\": \"load_ledger\", \"description\": \"Load expense rows from a CSV file\"}, {\"name\": \"category_totals\", \"description\": \"Total spend per category, or one category\"}, {\"name\": \"find_anomalies\", \"description\": \"Find rows far above the median row\"}, {\"name\": \"budget_check\", \"description\": \"Compare total spend against a budget\"}]",
+                "type": "string"
+              },
+              "gen_ai.input.messages": {
+                "value": "[{\"role\": \"user\", \"parts\": [{\"type\": \"text\", \"content\": \"Question: Where did money leak this month and am I over budget?\\nSummary state: {\\\"loaded\\\": {\\\"rows\\\": 46, \\\"total\\\": 4428000}, \\\"totals\\\": {\\\"household\\\": 1490000, \\\"food\\\": 1132000, \\\"transport\\\": 669000, \\\"health\\\": 627000, \\\"utilities\\\": 510000}, \\\"food_total\\\": {\\\"food\\\": 1132000}, \\\"anomalies\\\": {\\\"threshold\\\": 302000, \\\"anomalies\\\": [{\\\"date\\\": \\\"2026-12-14\\\", \\\"category\\\": \\\"household\\\", \\\"item\\\": \\\"water pump replacement\\\", \\\"amount\\\": 850000}, {\\\"date\\\": \\\"2026-12-19\\\", \\\"category\\\": \\\"food\\\", \\\"item\\\": \\\"family gathering catering\\\", \\\"amount\\\": 620000}]}, \\\"budget\\\": {\\\"budget\\\": 3000000, \\\"total\\\": 4428000, \\\"over_by\\\": 1428000}}\"}]}]",
+                "type": "string"
+              },
+              "thread.id": {
+                "value": "128416453681280",
+                "type": "string"
+              },
+              "thread.name": {
+                "value": "MainThread",
+                "type": "string"
+              },
+              "gen_ai.response.model": {
+                "value": "ledger-scout-planner-1",
+                "type": "string"
+              },
+              "gen_ai.response.id": {
+                "value": "local-ledger-scout-sdk-verify-6",
+                "type": "string"
+              },
+              "gen_ai.output.messages": {
+                "value": "[{\"role\": \"assistant\", \"parts\": [{\"type\": \"text\", \"content\": \"Top leak category: household at 1490000. Food total: 1132000. Anomalies above 302000: 2. Anomaly: 2026-12-14 water pump replacement 850000. Anomaly: 2026-12-19 family gathering catering 620000. Over budget by 1428000 of 3000000.\"}]}]",
+                "type": "string"
+              },
+              "gen_ai.response.finish_reasons": {
+                "value": "[\"stop\"]",
+                "type": "string"
+              },
+              "gen_ai.usage.input_tokens": {
+                "value": 423,
+                "type": "integer"
+              },
+              "gen_ai.usage.output_tokens": {
+                "value": 84,
+                "type": "integer"
+              },
+              "gen_ai.usage.total_tokens": {
+                "value": 507,
+                "type": "integer"
+              },
+              "sentry.segment.id": {
+                "value": "a1192c61dd9d5adc",
+                "type": "string"
+              },
+              "sentry.segment.name": {
+                "value": "invoke_agent Ledger Scout",
+                "type": "string"
+              },
+              "sentry.sdk.name": {
+                "value": "sentry.python",
+                "type": "string"
+              },
+              "sentry.sdk.version": {
+                "value": "3.1.0",
+                "type": "string"
+              },
+              "process.runtime.name": {
+                "value": "CPython",
+                "type": "string"
+              },
+              "process.runtime.version": {
+                "value": "3.12.3",
+                "type": "string"
+              },
+              "server.address": {
+                "value": "htch-runtime",
+                "type": "string"
+              },
+              "sentry.environment": {
+                "value": "production",
+                "type": "string"
+              },
+              "sentry.release": {
+                "value": "ledger-scout@1.0.0",
+                "type": "string"
+              }
+            }
+          },
+          {
+            "trace_id": "ac1bf40465d04b20ad5e3b42edd1a591",
+            "span_id": "a1192c61dd9d5adc",
+            "name": "invoke_agent Ledger Scout",
+            "status": "ok",
+            "is_segment": true,
+            "start_timestamp": 1797765849.36738,
+            "end_timestamp": 1797765849.370486,
+            "attributes": {
+              "sentry.origin": {
+                "value": "manual",
+                "type": "string"
+              },
+              "sentry.trace_lifecycle": {
+                "value": "stream",
+                "type": "string"
+              },
+              "sentry.op": {
+                "value": "gen_ai.invoke_agent",
+                "type": "string"
+              },
+              "gen_ai.operation.name": {
+                "value": "invoke_agent",
+                "type": "string"
+              },
+              "gen_ai.agent.name": {
+                "value": "Ledger Scout",
+                "type": "string"
+              },
+              "gen_ai.conversation.id": {
+                "value": "ledger-scout-sdk-verify",
+                "type": "string"
+              },
+              "gen_ai.input.messages": {
+                "value": "[{\"role\": \"user\", \"parts\": [{\"type\": \"text\", \"content\": \"Where did money leak this month and am I over budget?\"}]}]",
+                "type": "string"
+              },
+              "gen_ai.system_instructions": {
+                "value": "You are Ledger Scout. Audit the expense ledger with tools. Call one tool per step. Finish with a short leak report.",
+                "type": "string"
+              },
+              "gen_ai.tool.definitions": {
+                "value": "[{\"name\": \"load_ledger\", \"description\": \"Load expense rows from a CSV file\"}, {\"name\": \"category_totals\", \"description\": \"Total spend per category, or one category\"}, {\"name\": \"find_anomalies\", \"description\": \"Find rows far above the median row\"}, {\"name\": \"budget_check\", \"description\": \"Compare total spend against a budget\"}]",
+                "type": "string"
+              },
+              "ledger_scout.mode": {
+                "value": "fixed",
+                "type": "string"
+              },
+              "thread.id": {
+                "value": "128416453681280",
+                "type": "string"
+              },
+              "thread.name": {
+                "value": "MainThread",
+                "type": "string"
+              },
+              "sentry.platform": {
+                "value": "python",
+                "type": "string"
+              },
+              "process.command_args": {
+                "value": [
+                  "verify_sentry_sdk.py"
+                ],
+                "type": "array"
+              },
+              "sentry.sdk.integrations": {
+                "value": [
+                  "argv",
+                  "atexit",
+                  "dedupe",
+                  "excepthook",
+                  "modules",
+                  "stdlib",
+                  "threading",
+                  "unraisablehook"
+                ],
+                "type": "array"
+              },
+              "sentry.segment.name.source": {
+                "value": "custom",
+                "type": "string"
+              },
+              "gen_ai.output.messages": {
+                "value": "[{\"role\": \"assistant\", \"parts\": [{\"type\": \"text\", \"content\": \"Top leak category: household at 1490000. Food total: 1132000. Anomalies above 302000: 2. Anomaly: 2026-12-14 water pump replacement 850000. Anomaly: 2026-12-19 family gathering catering 620000. Over budget by 1428000 of 3000000.\"}]}]",
+                "type": "string"
+              },
+              "gen_ai.usage.input_tokens": {
+                "value": 1699,
+                "type": "integer"
+              },
+              "gen_ai.usage.output_tokens": {
+                "value": 371,
+                "type": "integer"
+              },
+              "gen_ai.usage.total_tokens": {
+                "value": 2070,
+                "type": "integer"
+              },
+              "sentry.segment.id": {
+                "value": "a1192c61dd9d5adc",
+                "type": "string"
+              },
+              "sentry.segment.name": {
+                "value": "invoke_agent Ledger Scout",
+                "type": "string"
+              },
+              "sentry.sdk.name": {
+                "value": "sentry.python",
+                "type": "string"
+              },
+              "sentry.sdk.version": {
+                "value": "3.1.0",
+                "type": "string"
+              },
+              "process.runtime.name": {
+                "value": "CPython",
+                "type": "string"
+              },
+              "process.runtime.version": {
+                "value": "3.12.3",
+                "type": "string"
+              },
+              "server.address": {
+                "value": "htch-runtime",
+                "type": "string"
+              },
+              "sentry.environment": {
+                "value": "production",
+                "type": "string"
+              },
+              "sentry.release": {
+                "value": "ledger-scout@1.0.0",
+                "type": "string"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "agent_summary": {
+    "conversation_id": "ledger-scout-sdk-verify",
+    "sentry_enabled": true,
+    "model_calls": 6,
+    "tool_calls": 5,
+    "tool_errors": 0,
+    "input_tokens": 1699,
+    "output_tokens": 371,
+    "total_tokens": 2070,
+    "cost_usd": 0.0,
+    "root_duration_ms": 4.135
+  },
+  "note": "Captured locally with a placeholder DSN. Nothing was sent to Sentry."
+}

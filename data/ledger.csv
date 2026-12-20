@@ -1,0 +1,47 @@
+date,category,item,amount
+2026-12-01,household,detergent,104000
+2026-12-01,utilities,water bill,58000
+2026-12-02,food,vegetables,113000
+2026-12-02,utilities,water bill,70000
+2026-12-03,health,vitamins,54000
+2026-12-03,household,soap,93000
+2026-12-04,food,noodles,51000
+2026-12-04,health,vitamins,72000
+2026-12-05,transport,fuel,19000
+2026-12-05,utilities,internet,82000
+2026-12-06,household,cleaning spray,16000
+2026-12-06,household,soap,115000
+2026-12-07,food,coffee,68000
+2026-12-07,transport,fuel,78000
+2026-12-08,food,rice and eggs,101000
+2026-12-08,household,soap,113000
+2026-12-09,health,vitamins,36000
+2026-12-09,utilities,internet,44000
+2026-12-10,health,vitamins,81000
+2026-12-10,household,light bulb,10000
+2026-12-11,health,pharmacy,14000
+2026-12-11,household,light bulb,29000
+2026-12-12,health,vitamins,71000
+2026-12-12,transport,fuel,79000
+2026-12-13,food,chicken,106000
+2026-12-13,transport,parking,61000
+2026-12-14,household,water pump replacement,850000
+2026-12-14,transport,fuel,81000
+2026-12-14,utilities,water bill,102000
+2026-12-15,transport,ride hail,58000
+2026-12-15,utilities,water bill,21000
+2026-12-16,health,clinic visit,89000
+2026-12-16,household,soap,29000
+2026-12-17,transport,parking,20000
+2026-12-18,health,clinic visit,16000
+2026-12-19,food,family gathering catering,620000
+2026-12-19,health,vitamins,87000
+2026-12-20,transport,ride hail,95000
+2026-12-21,health,pharmacy,107000
+2026-12-22,utilities,internet,82000
+2026-12-23,household,light bulb,46000
+2026-12-24,transport,bus fare,97000
+2026-12-25,transport,fuel,81000
+2026-12-26,utilities,internet,51000
+2026-12-27,household,light bulb,85000
+2026-12-28,food,vegetables,73000

@@ -1,0 +1,31 @@
+{
+  "question": "Where did money leak this month and am I over budget?",
+  "answer": "Top leak category: household at 1490000. Food total: 1132000. Anomalies above 302000: 2. Anomaly: 2026-12-14 water pump replacement 850000. Anomaly: 2026-12-19 family gathering catering 620000. Over budget by 1428000 of 3000000.",
+  "naive": {
+    "conversation_id": "ledger-scout-naive-demo",
+    "sentry_enabled": false,
+    "model_calls": 8,
+    "tool_calls": 7,
+    "tool_errors": 1,
+    "input_tokens": 6941,
+    "output_tokens": 486,
+    "total_tokens": 7427,
+    "cost_usd": 0.0,
+    "root_duration_ms": 4.089
+  },
+  "fixed": {
+    "conversation_id": "ledger-scout-fixed-demo",
+    "sentry_enabled": false,
+    "model_calls": 6,
+    "tool_calls": 5,
+    "tool_errors": 0,
+    "input_tokens": 1699,
+    "output_tokens": 371,
+    "total_tokens": 2070,
+    "cost_usd": 0.0,
+    "root_duration_ms": 1.101
+  },
+  "tokens_saved": 5357,
+  "tokens_saved_percent": 72.1,
+  "note": "Local evidence only. Sentry screenshots still require a real SENTRY_DSN run in the approved Sentry account."
+}
