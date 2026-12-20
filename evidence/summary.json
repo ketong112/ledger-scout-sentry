@@ -11,7 +11,7 @@
     "output_tokens": 486,
     "total_tokens": 7427,
     "cost_usd": 0.0,
-    "root_duration_ms": 4.089
+    "root_duration_ms": 3.587
   },
   "fixed": {
     "conversation_id": "ledger-scout-fixed-demo",
@@ -23,9 +23,9 @@
     "output_tokens": 371,
     "total_tokens": 2070,
     "cost_usd": 0.0,
-    "root_duration_ms": 1.101
+    "root_duration_ms": 1.022
   },
   "tokens_saved": 5357,
   "tokens_saved_percent": 72.1,
-  "note": "Local evidence only. Sentry screenshots still require a real SENTRY_DSN run in the approved Sentry account."
+  "note": "Same ledger, same final answer. Token counts come from the local tokenizer."
 }

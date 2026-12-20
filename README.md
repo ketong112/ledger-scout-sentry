@@ -38,4 +38,4 @@ The naive planner stuffed the full ledger into every model input, reloaded the l
 2. `evidence/summary.json` holds the measured comparison.
 3. `evidence/sentry-sdk-capture.json` holds a real sentry-sdk 3.1.0 envelope captured locally with a placeholder DSN and a capture transport. Nothing was sent to Sentry. It proves 12 spans serialize with the right `gen_ai` attributes.
 4. `evidence/demo-local-transcript.txt` holds a real local terminal run of both modes, the comparison, and the unit tests.
-5. Sentry screenshots are not included because no approved Sentry account run has happened yet. They must come from the real dashboard.
+5. `evidence/ledger-scout-demo.mp4` is an 82.6 second screen recording. It runs `python3 agent/compare_modes.py` live in a terminal, then walks through the real Sentry AI Agents overview, naive trace, broken tool span, and fixed trace from 20 December 2026.

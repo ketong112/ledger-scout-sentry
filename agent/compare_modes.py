@@ -41,8 +41,8 @@ def main() -> None:
         "tokens_saved": saved,
         "tokens_saved_percent": pct,
         "note": (
-            "Local evidence only. Sentry screenshots still require a real "
-            "SENTRY_DSN run in the approved Sentry account."
+            "Same ledger, same final answer. "
+            "Token counts come from the local tokenizer."
         ),
     }
     (evidence / "summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
